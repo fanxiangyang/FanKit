@@ -17,7 +17,7 @@ Installation（安装）
 ==============
 ### CocoaPods
 
-1. Add `pod 'FanKit','~> 1.1.0'` to your Podfile.
+1. Add `pod 'FanKit', '~> 1.1.2'` to your Podfile.
 2. Run `pod install` or `pod update`.
 3. Import "FanKit.h".
 
@@ -45,9 +45,7 @@ Installation（安装）
 
 Requirements(系统要求)
 ==============
-FanKit该项目最低支持 iOS 10.0。
-
-注意：随着iOS系统更新换代，iOS10.0以下，不适配了,部分API必须10.0。
+CocoaPods 版 FanKit 自 1.1.2 起最低支持 iOS 15.0。仍需支持 iOS 10–14 的项目，请固定到兼容的旧版本。
 
 
 Function Example(功能事例)
@@ -59,6 +57,9 @@ Function Example(功能事例)
 
 更新历史(Version Update)
 ==============
+### Release 1.1.2
+* CocoaPods 最低部署目标更新为 iOS 15.0。
+
 ### Release 1.1.0 
 * 1.添加对Swift Package Manager的支持
 * 2.其他各功能优化，及bug修复
